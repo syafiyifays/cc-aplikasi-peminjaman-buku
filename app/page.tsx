@@ -3,6 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { Newsreader, Instrument_Sans } from "next/font/google";
 
+const NAMA = "Syafiy"; // ganti dengan nama lengkap jika perlu
+const NIM = "ISI_NIM_KAMU"; // ganti dengan NIM kamu
+
 const serif = Newsreader({ subsets: ["latin"], display: "swap" });
 const sans = Instrument_Sans({ subsets: ["latin"], display: "swap" });
 
@@ -505,6 +508,14 @@ export default function Home() {
             </div>
           </section>
         </div>
+
+        {/* Footer */}
+        <footer className="mt-14 flex flex-col gap-1 border-t border-stone-300 pt-5 text-sm text-stone-600 sm:flex-row sm:justify-between">
+          <span>Dibuat oleh Muhammad Syafiy Fakhri, NIM: 241011700648</span>
+          <span>
+            Tugas Individu Cloud Computing: Deploy Aplikasi Web di PaaS Vercel
+          </span>
+        </footer>
       </div>
     </main>
   );
